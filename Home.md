@@ -1,5 +1,3 @@
-# About
-
 Sql Hawk is tool for source controlling, migrating and documenting database schemas.
 
 It is a fork of [SchemaSpy](http://schemaspy.sourceforge.net/) (a sql documenting tool) aimed at providing the ability to source control schema information and apply change scripts.
@@ -19,9 +17,9 @@ For the relationship graphs you will need the dot executable - http://graphviz.o
 
 Command line argument information can be found by running the jar with --help.
 
-See also sqlHawk command line reference on this wiki (copied verbatim from the command line output)
+See also [sqlHawk command line reference](sqlHawk-command-line-reference) on this wiki (copied verbatim from the command line output)
 
-Using sqlHawk for database versioning
+[Using sqlHawk for database versioning](Using-sqlHawk-for-database-versioning)
 
 # Example invocations
 
