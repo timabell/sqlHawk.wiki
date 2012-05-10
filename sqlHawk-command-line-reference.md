@@ -1,5 +1,6 @@
 Usage:
-java -jar sqlHawk.jar [--help] [--log-level <log-level>] [--db-help] [(-t|--db-type)
+
+**java -jar sqlHawk.jar** [--help] [--log-level <log-level>] [--db-help] [(-t|--db-type)
 <db-type>] [(-h|--host) <host>] [--port <port>] [(-u|--user) <user>] [--sso]
 [--pfp] [(-p|--password) <password>] [(-d|--database) <database>] [(-s|--schema)
 <schema>] [--schemas <schemas>] [--driver-path <driver-path>]
