@@ -13,6 +13,12 @@ For sql server you will also need the jtds driver http://jtds.sourceforge.net/wh
 
 For the relationship graphs you will need the dot executable - http://graphviz.org/Download.php (which you can install through [NPackd](https://code.google.com/p/windows-package-manager/) if you like).
 
+# Download
+
+* Latest: http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.5.jar
+* Previous release: http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.4.4.jar
+
+
 # Usage
 
 Command line argument information can be found by running the jar with --help.
