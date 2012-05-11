@@ -67,6 +67,12 @@ java.sql.SQLException: Single-Sign-On is only supported on Windows. Please speci
 
 (nearly!)
 
+## Linux + mysql
+
+sudo apt-get install libmysql-java
+
+java -jar sqlhawk.jar  --database-input --html-output --xml-output --target-path schema-doc -t mysql -h localhost -d sakila --no-implied -u root --driver-path /usr/share/java/mysql-connector-java.jar
+
 # Features
 
 Retains all the original features of SchemaSpy (though some may be currently broken in this early version), and adds it's own set:
