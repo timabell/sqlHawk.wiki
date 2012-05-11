@@ -57,6 +57,16 @@ mydb.bat --target-path mydb-definition --database-input --scm-output
 
 ref: http://stackoverflow.com/questions/357315/get-list-of-passed-arguments-in-windows-batch-script-bat/357338#357338
 
+## Linux + jtds
+
+sudo apt-get install libjtds-java
+
+java -jar sqlhawk.jar  --database-input --html-output --xml-output --target-path schema-doc -t mssql05-jtds -h dbserver--port 1433 --sso -d mydb -s dbo --no-implied --driver-path /usr/share/java/jtds.jar
+
+java.sql.SQLException: Single-Sign-On is only supported on Windows. Please specify a user name.
+
+(nearly!)
+
 # Features
 
 Retains all the original features of SchemaSpy (though some may be currently broken in this early version), and adds it's own set:
