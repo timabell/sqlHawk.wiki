@@ -15,9 +15,15 @@ For the relationship graphs you will need the dot executable - http://graphviz.o
 
 # Download
 
-* Latest: http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.5.jar
-* Previous release: http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.4.4.jar
+## Stable release
+* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.4.4.jar
 
+## Beta releases
+
+These have known issues, the most problematic regression being [issue #27](https://github.com/timabell/sqlHawk/issues/27).
+
+* Hot of the press after lots of refactoring: http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.5.1.jar
+* Previous attempt: http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.5.jar
 
 # Usage
 
