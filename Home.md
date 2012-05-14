@@ -22,7 +22,7 @@ For the relationship graphs you will need the dot executable - http://graphviz.o
 
 These have known issues, the most problematic regression being [issue #27](https://github.com/timabell/sqlHawk/issues/27).
 
-* Hot of the press after lots of refactoring: http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.5.1.jar
+* Hot of the press after lots of refactoring: http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.5.1.jar or after even more vandalism http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.5.2.jar in an attempt to rip some unmaintainable code from behind the scenes.
 * Previous attempt: http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.5.jar
 
 # Usage
