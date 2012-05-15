@@ -15,7 +15,9 @@ For the relationship graphs you will need the dot executable - http://graphviz.o
 
 # Download
 
-## Beta releases (recommended you try this first)
+## Latest releases
+
+I recommend you try this one before dropping back to the stable release if you have a specific problem (make sure you file a bug if you do!)
 
 * Hot of the press after lots of refactoring: http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.5.3.jar
 
