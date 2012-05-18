@@ -57,6 +57,6 @@ Ideally the sqlhawk should after running the scripts validate that the new schem
 
 # Notes
 
-Developers need to be aware that scripts will never be run twice on the same database, so if a script has already been applies (say to the production database) then modifying that script will have no effect. Instead a new correction script will have to be written.
+Developers need to be aware that scripts will never be run twice on the same database, so if a script has already been applied (say to the production database) then modifying that script will have no effect. Instead a new correction script will have to be written.
 
 If you follow the recommended build process for test databases of repeatedly dropping, restoring from backup and applying outstanding scripts then modified scripts will be re-run on the test environment where they are a higher version than the backup copy of the database.
