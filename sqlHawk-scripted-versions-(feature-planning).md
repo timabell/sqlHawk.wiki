@@ -22,6 +22,11 @@ The tool should be able to create the table if it's missing, but should by defau
 
 The tool should allow specifying an alternate name (in case there's a clash with an existing table.
 
+* `UpgradeId int not null auto_increment,`  # simple primary key to see ordering easily
+* `UpgradeDate TIMESTAMP DEFAULT CURRENT_TIMESTAMP,`   # when the individual script was applied, will be slightly different across the batch
+* `Batch nvarchar(200),`   # some kind of user generated string that groups together a set of scripts in an upgrade into a single batch, e.g. the output of `git describe`, or a svn version number.
+* `ScriptPath nvarchar(400),`   # which script was run, used to prevent scripts being run twice
+
 # Branch handling
 
 I've been giving some thought to how to handle multiple feature branches of development.
