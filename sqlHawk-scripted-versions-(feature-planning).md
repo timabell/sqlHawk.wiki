@@ -26,7 +26,7 @@ Could be as simple as a table called "version" with an single row and single int
 
 Better version would be to have table versionLog, which records changeid, date applied, new version (int), and possibly an extra description fields for the output of "git describe".
 
-The tool should create the table if it's missing.
+The tool should be able to create the table if it's missing, but should by default fail if it's not there.
 
 The tool should allow specifying an alternate name (in case there's a clash with an existing table.
 
