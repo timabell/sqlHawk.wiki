@@ -117,6 +117,14 @@ java.sql.SQLException: Single-Sign-On is only supported on Windows. Please speci
         -t mysql -h localhost -d sakila --no-implied -u root \
         --driver-path /usr/share/java/mysql-connector-java.jar
 
+## Sql Server instance
+
+    java -jar "C:\Program Files\SqlHawk\sqlhawk.jar" ^
+        --database-input -t mssql05-jtds-instance -h localhost --database-instance SQLEXPRESS ^
+            --sso -d test -s dbo ^
+        --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar" ^
+        ... output options here ...
+
 # Features
 
 Retains all the original features of SchemaSpy (though some may be currently broken in this early version), and adds it's own set:
