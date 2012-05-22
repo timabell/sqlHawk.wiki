@@ -54,7 +54,7 @@ This is what schemaSpy is designed to do. This functionality has been retained (
 
     java -jar sqlHawk.jar                                                    \
         --database-input -t mssql05-jtds -h localhost --sso -d test -s dbo   \
-        --driver-path /usr/share/java/jtds-1.2.5.jar                         \
+        --driver-path /usr/share/java/jtds.jar                               \
         --html-output --xml-output --target-path ../doc                      \
         --graphviz-path "/usr/bin/dot"
 
@@ -62,37 +62,46 @@ _Note: line continuation characters above for readability: `\` on Linux, `^` on 
 
 ## Produce source control friendly files representing an existing sql server database structure
 
-    java -jar sqlHawk.jar                                                    \
-        --database-input -t mssql05-jtds -h localhost --sso -d test -s dbo   \
-        --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"           \
-
-        --database-input --scm-output --target-path ../doc -t mssql05-jtds -h localhost --port 1434 --sso -d test -s dbo --no-implied --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"
+    java -jar sqlHawk.jar                                                    ^
+        --database-input -t mssql05-jtds -h localhost --sso -d test -s dbo   ^
+        --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"           ^
+        --scm-output --target-path ../scm
 
 ## Force the stored procedures in a sql server database to match a list of sql files on the file system
 
 Check your backups before running this! It's destructive.
 
-java -jar sqlHawk.jar --database-output --scm-input --target-path ../doc -t mssql05-jtds -h localhost --port 1434 --sso -d test -s dbo --no-implied --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"
+    java -jar sqlHawk.jar                                                    ^
+        --scm-input --target-path ../scm                                     ^
+        --database-output -t mssql05-jtds -h localhost --sso -d test -s dbo  ^
+        --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"
 
 ## Wrapper batch file
 
 Due to the large number of arguments required, you may find it useful to wrap your common arguments in a batch file / shell script.
 
-## Windows example:
+## Windows (oracle) example:
 
-mydb.bat
-java -jar "\Program Files\SqlHawk\sqlHawk-release-0.4.4.jar" -t orathin -h myhost --port 1521 -d mydb -s myschema -u myuser -p mypass --graphviz-path "\Program Files\Graphviz2.26.3" %*
+    _mydb.bat_
+    java -jar "\Program Files\SqlHawk\sqlHawk-release-0.4.4.jar"                   ^
+        -t orathin -h myhost --port 1521 -d mydb -s myschema -u myuser -p mypass   ^
+        --graphviz-path "\Program Files\Graphviz2.26.3" %*
 
 simplified command line usage
-mydb.bat --target-path mydb-definition --database-input --scm-output
+
+    mydb.bat --target-path mydb-definition --database-input --scm-output
 
 ref: http://stackoverflow.com/questions/357315/get-list-of-passed-arguments-in-windows-batch-script-bat/357338#357338
 
 ## Linux + jtds
 
-sudo apt-get install libjtds-java
+    sudo apt-get install libjtds-java
 
-java -jar sqlhawk.jar  --database-input --html-output --xml-output --target-path schema-doc -t mssql05-jtds -h dbserver--port 1433 --sso -d mydb -s dbo --no-implied --driver-path /usr/share/java/jtds.jar
+    java -jar sqlhawk.jar  \
+        --database-input \
+        --html-output --xml-output \
+        --target-path schema-doc -t mssql05-jtds -h dbserver--port 1433 --sso -d mydb -s dbo \
+        --driver-path /usr/share/java/jtds.jar
 
 java.sql.SQLException: Single-Sign-On is only supported on Windows. Please specify a user name.
 
@@ -100,9 +109,13 @@ java.sql.SQLException: Single-Sign-On is only supported on Windows. Please speci
 
 ## Linux + mysql
 
-sudo apt-get install libmysql-java
+    sudo apt-get install libmysql-java
 
-java -jar sqlhawk.jar  --database-input --html-output --xml-output --target-path schema-doc -t mysql -h localhost -d sakila --no-implied -u root --driver-path /usr/share/java/mysql-connector-java.jar
+    java -jar sqlhawk.jar  \
+        --database-input \
+        --html-output --xml-output --target-path schema-doc  \
+        -t mysql -h localhost -d sakila --no-implied -u root \
+        --driver-path /usr/share/java/mysql-connector-java.jar
 
 # Features
 
