@@ -36,13 +36,19 @@ See also [sqlHawk command line reference](wiki/sqlHawk-command-line-reference) o
 
 ## Get help
 
-java -jar sqlHawk.jar --help
+`java -jar sqlHawk.jar --help`
 
 ## Produce html documentation from a sql server
 
 This is what schemaSpy is designed to do. This functionality has been retained (in theory).
 
-java -jar sqlHawk.jar --database-input --html-output --xml-output --target-path ../doc -t mssql05-jtds -h localhost --port 1434 --sso -d test -s dbo --no-implied --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar" --graphviz-path "C:\Program Files (x86)\Graphviz\"
+    java -jar sqlHawk.jar                                                    \
+        --database-input -t mssql05-jtds -h localhost --sso -d test -s dbo   \
+        --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"           \
+        --html-output --xml-output --target-path ../doc                      \
+        --graphviz-path "C:\Program Files (x86)\Graphviz\"
+
+_Note: line continuation `\` is for Linux, use `^` on windows_
 
 ## Produce source control friendly files representing an existing sql server database structure
 
