@@ -42,17 +42,31 @@ See also [sqlHawk command line reference](wiki/sqlHawk-command-line-reference) o
 
 This is what schemaSpy is designed to do. This functionality has been retained (in theory).
 
-    java -jar sqlHawk.jar                                                    \
-        --database-input -t mssql05-jtds -h localhost --sso -d test -s dbo   \
-        --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"           \
-        --html-output --xml-output --target-path ../doc                      \
+### Windows
+
+    java -jar sqlHawk.jar                                                    ^
+        --database-input -t mssql05-jtds -h localhost --sso -d test -s dbo   ^
+        --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"           ^
+        --html-output --xml-output --target-path ../doc                      ^
         --graphviz-path "C:\Program Files (x86)\Graphviz\"
 
-_Note: line continuation `\` is for Linux, use `^` on windows_
+### Linux
+
+    java -jar sqlHawk.jar                                                    \
+        --database-input -t mssql05-jtds -h localhost --sso -d test -s dbo   \
+        --driver-path /usr/share/java/jtds-1.2.5.jar                         \
+        --html-output --xml-output --target-path ../doc                      \
+        --graphviz-path "/usr/bin/dot"
+
+_Note: line continuation characters above for readability: `\` on Linux, `^` on windows_
 
 ## Produce source control friendly files representing an existing sql server database structure
 
-java -jar sqlHawk.jar --database-input --scm-output --target-path ../doc -t mssql05-jtds -h localhost --port 1434 --sso -d test -s dbo --no-implied --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"
+    java -jar sqlHawk.jar                                                    \
+        --database-input -t mssql05-jtds -h localhost --sso -d test -s dbo   \
+        --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"           \
+
+        --database-input --scm-output --target-path ../doc -t mssql05-jtds -h localhost --port 1434 --sso -d test -s dbo --no-implied --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"
 
 ## Force the stored procedures in a sql server database to match a list of sql files on the file system
 
