@@ -71,10 +71,20 @@ _Note: line continuation characters above for readability: `\` on Linux, `^` on 
 
 Check your backups before running this! It's destructive.
 
+Before the first run you need to set up the tracking table as follows:
+
+    java -jar "C:\Program Files\SqlHawk\sqlhawk.jar" ^
+        --initialize-tracking -t mssql05-jtds -h sig-db --sso -d %1 -s dbo ^
+        --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"
+
+Then to apply the changes held on the file system:
+
+    REM !! Destructive !! Backup your database first !!
     java -jar sqlHawk.jar                                                    ^
         --scm-input --target-path ../scm                                     ^
         --database-output -t mssql05-jtds -h localhost --sso -d test -s dbo  ^
         --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"
+
 
 ## Wrapper batch file
 
