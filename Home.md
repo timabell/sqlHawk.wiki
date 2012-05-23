@@ -221,6 +221,7 @@ Single sign-on (--sso) for sql server requires ntlmauth.dll from jtds-1.2.5-dist
 * http://www.red-gate.com/ - various tools from redgate overlap with this tool, notably the sql version control tool. Data & Schema Compare can be used for db publishing.
 * http://code.google.com/p/oracle-ddl2svn/ oracle DDL export tool, quite similar approach
 * http://sourceforge.net/projects/oraschemadoc/ oracle specific documentation tool
+* http://code.google.com/p/dbdeploy/
 
 ## Other interwebs reading material
 * http://www.codinghorror.com/blog/2008/02/get-your-database-under-version-control.html
