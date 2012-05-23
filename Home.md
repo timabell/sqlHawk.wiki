@@ -21,8 +21,9 @@ I recommend you try this one before dropping back to the stable release if you h
 
 * http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.6.jar - the first release to support running upgrade scripts
 
-## Stable release
-* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.4.4.jar
+## Beta release
+
+* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.6.1.jar - transactions for scripted updates
 
 # Usage
 
