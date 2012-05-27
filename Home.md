@@ -23,7 +23,7 @@ I recommend you try this one before dropping back to the stable release if you h
 
 ## Beta release
 
-* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.6.1.jar - transactions for scripted updates
+* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.6.2.jar - transactions for scripted updates, work on console output, reasonable batch splitter
 
 # Usage
 
