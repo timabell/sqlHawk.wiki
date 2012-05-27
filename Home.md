@@ -232,3 +232,7 @@ Single sign-on (--sso) for sql server requires ntlmauth.dll from jtds-1.2.5-dist
 * http://www.depesz.com/index.php/2010/08/22/versioning/
 * http://thedailywtf.com/Articles/Database-Changes-Done-Right.aspx
 * sql server snapshots http://blog.sqlauthority.com/2010/04/05/sql-server-2008-introduction-to-snapshot-database-restore-from-snapshot/ (could be useful for repeated deployments in a continuous integration (CI) environment)
+
+# Known issues
+
+Other than items in the issue tracker, there is rudimentary support for splitting upgrade sql scripts into batches by the GO statement. This is prone to parsing errors as sqlHawk doesn't do full SQL parsing before splitting. See http://stackoverflow.com/questions/10734824/how-can-i-support-the-sql-go-statement-in-a-java-jtds-application and https://github.com/timabell/sqlHawk/issues/41
