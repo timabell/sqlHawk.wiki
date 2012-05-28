@@ -14,3 +14,5 @@ For sql server you will also need the jtds driver http://jtds.sourceforge.net/wh
 [jtds-1.2.5-dist.zip](http://downloads.sourceforge.net/project/jtds/jtds/1.2.5/jtds-1.2.5-dist.zip)), Extract this and place the contents in a new folder: "C:\Program Files\jtds-1.2.5\" (or adjust the example paths below).
 
 For the relationship graphs you will need the dot executable - http://graphviz.org/Download.php (which you can install through [NPackd](https://code.google.com/p/windows-package-manager/) if you like).
+
+Single sign-on (--sso) for sql server requires ntlmauth.dll from jtds-1.2.5-dist\x86\SSO\ in the jtds zip (or the x64 version). Copy this to the same folder as sqlHawk.jar for this to work.
