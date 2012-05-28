@@ -110,3 +110,9 @@ java.sql.SQLException: Single-Sign-On is only supported on Windows. Please speci
             --sso -d test -s dbo ^
         --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar" ^
         ... output options here ...
+
+# Things to watch out for
+
+sqlHawk uses a standard string replace for changing ALTER to CREATE and vice-versa when handling stored procedure definitionas, so make sure there are no mentions of the string "create" or "alter" before the real CREATE at the start of the proc (eg in a comment).
+
+Single sign-on (--sso) for sql server requires ntlmauth.dll from jtds-1.2.5-dist\x86\SSO\ in the jtds zip (or the x64 version). Copy this to the same folder as sqlHawk.jar for this to work.
