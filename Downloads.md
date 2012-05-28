@@ -6,7 +6,7 @@ Download SqlHawk here, and get the dependencies ready.
 
 # "Stable" release
 
-* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.6.jar - the first release to support running upgrade scripts
+* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.6.jar - the first release to support running upgrade scripts. Use this as a fallback if you have a problem with the latest release
 
 # Dependencies
 
