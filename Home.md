@@ -1,5 +1,9 @@
 All about SqlHawk
 
+* [Project page](http://timabell.github.com/sqlHawk)
+* [[Downloads]]
+* [[Usage instructions]]
+
 # About
 
 Sql Hawk is tool for source controlling, migrating and documenting database schemas.
