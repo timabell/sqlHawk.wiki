@@ -71,6 +71,7 @@ Retains all the original features of SchemaSpy (though some may be currently bro
 * http://www.depesz.com/index.php/2010/08/22/versioning/
 * http://thedailywtf.com/Articles/Database-Changes-Done-Right.aspx
 * sql server snapshots http://blog.sqlauthority.com/2010/04/05/sql-server-2008-introduction-to-snapshot-database-restore-from-snapshot/ (could be useful for repeated deployments in a continuous integration (CI) environment)
+* Presentation demonstrating schemaspy http://www.slideshare.net/junyuo/visualizing-a-database-structure-with-schemaspy
 
 # Known issues
 
