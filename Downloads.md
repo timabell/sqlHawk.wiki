@@ -8,6 +8,10 @@ Download SqlHawk here, and get the dependencies ready.
 
 * http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.6.jar - the first release to support running upgrade scripts. Use this as a fallback if you have a problem with the latest release
 
+# Beta release
+
+* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.7.jar - almost completely untested, but supports read/write of views and functions, plus a load of other changes
+
 # Dependencies
 
 For sql server you will also need the jtds driver http://jtds.sourceforge.net/which you then specify the path of the jar in the command line. (Direct link:
