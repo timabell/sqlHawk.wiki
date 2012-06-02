@@ -1,16 +1,12 @@
 Download SqlHawk here, and get the dependencies ready.
  
-# Latest release (recommended)
+# Latest release
 
-* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.6.2.jar - transactions for scripted updates, work on console output, reasonable batch splitter
+* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.7.jar - support for view & function updates, better log output. See commit log for more details.
 
 # "Stable" release
 
-* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.6.jar - the first release to support running upgrade scripts. Use this as a fallback if you have a problem with the latest release
-
-# Beta release
-
-* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.7.jar - almost completely untested, but supports read/write of views and functions, plus a load of other changes
+* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.6.2.jar
 
 # Dependencies
 
