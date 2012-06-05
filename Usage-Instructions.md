@@ -117,7 +117,7 @@ java.sql.SQLException: Single-Sign-On is only supported on Windows. Please speci
 SqlHawk uses a standard string replace for changing ALTER to CREATE and vice-versa when handling stored procedure definitionas. SqlHawk looks for the first one at the start of a line so it is possible to trip it up with a comment.
 
 ## SSO
-Single sign-on (--sso) for sql server requires ntlmauth.dll from jtds-1.2.5-dist\x86\SSO\ in the jtds zip (or the x64 version). Copy this to the same folder as sqlHawk.jar for this to work.
+Single sign-on (`--sso`) for Sql Server requires `ntlmauth.dll` from `jtds-1.2.5-dist\x86\SSO\` in the jtds zip (or `jtds-1.2.5-dist\x64\SSO\` if you are on a 64-bit OS). Copy the relevant dll to `c:\windows\system32\` for SSO to work.
 
 ## Batch splitting
 There is rudimentary support for splitting upgrade sql scripts into batches by the GO statement. This is prone to parsing errors as sqlHawk doesn't do full SQL parsing before splitting. See http://stackoverflow.com/questions/10734824/how-can-i-support-the-sql-go-statement-in-a-java-jtds-application and https://github.com/timabell/sqlHawk/issues/41 Post 0.6.1 scripts will be split only when GO is found on a line on its own, ignoring whitespace before and after, and case insensitive.
