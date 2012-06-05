@@ -1,3 +1,6 @@
+
+<img src="http://timabell.github.com/sqlHawk/images/sqlHawk-logo.svg" height="50px;" alt="logo"/>
+
 SqlHawk is tool for source controlling, migrating and documenting database schemas.
 
 [SqlHawk Homepage](http://timabell.github.com/sqlHawk/)
