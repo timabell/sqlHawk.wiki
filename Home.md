@@ -1,7 +1,3 @@
-All about SqlHawk
-
-# About
-
 Sql Hawk is tool for source controlling, migrating and documenting database schemas.
 
 It is a fork of [SchemaSpy](http://schemaspy.sourceforge.net/) (a sql documenting tool) aimed at providing the ability to source control schema information and apply change scripts.
