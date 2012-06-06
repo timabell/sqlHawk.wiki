@@ -8,6 +8,13 @@ Download SqlHawk here, and get the dependencies ready.
 
 * http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.6.2.jar
 
+# Beta releases
+
+* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.7.1.jar - re-read after script update, wider transaction
+* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.7.2.jar - massive refactoring of config reading ready for test suite
+
+
+
 # Dependencies
 
 ## Html output - dot
