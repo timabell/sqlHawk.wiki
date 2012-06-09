@@ -38,6 +38,7 @@ Main project page: http://timabell.github.com/sqlHawk/
 * http://thedailywtf.com/Articles/Database-Changes-Done-Right.aspx
 * sql server snapshots http://blog.sqlauthority.com/2010/04/05/sql-server-2008-introduction-to-snapshot-database-restore-from-snapshot/ (could be useful for repeated deployments in a continuous integration (CI) environment)
 * Presentation demonstrating schemaspy http://www.slideshare.net/junyuo/visualizing-a-database-structure-with-schemaspy
+* http://tech.groups.yahoo.com/group/agileDatabases/
 
 ## Database Unit Testing
 * http://www.dallaway.com/acad/dbunit.html
