@@ -1,5 +1,7 @@
 # Relevant links
 
+Main project page: http://timabell.github.com/sqlHawk/
+
 ## Stack overflow on the subject of database versioning
 * http://stackoverflow.com/questions/115369/do-you-source-control-your-databases
 * http://stackoverflow.com/questions/1955405/need-a-net-database-versioning-script-runner
