@@ -12,6 +12,7 @@
 * http://stackoverflow.com/questions/1534579/verify-database-changes-version-control
 * http://stackoverflow.com/questions/77172/stored-procedures-db-schema-in-source-control
 * http://stackoverflow.com/questions/461581/continuous-integration-keeping-the-test-db-schema-up-to-date
+* http://stackoverflow.com/questions/988426/how-should-you-build-your-database-from-source-control
 
 ## Related tools
 * http://secretgeek.net/dbcontrol.asp (aka the competitor list!)
