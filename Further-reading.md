@@ -25,6 +25,7 @@
 * http://code.google.com/p/oracle-ddl2svn/ oracle DDL export tool, quite similar approach
 * http://sourceforge.net/projects/oraschemadoc/ oracle specific documentation tool
 * http://code.google.com/p/dbdeploy/
+* http://www.innovartis.co.uk/products/products.aspx
 
 ## Other interwebs reading material
 * http://www.codinghorror.com/blog/2008/02/get-your-database-under-version-control.html
