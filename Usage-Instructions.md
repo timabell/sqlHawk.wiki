@@ -6,7 +6,7 @@ Command line argument information can be found by running the jar with --help.
 
 See also [sqlHawk command line reference](wiki/sqlHawk-command-line-reference) on this wiki (copied verbatim from the command line output)
 
-[Using sqlHawk for database versioning](wiki/Using-sqlHawk-for-database-versioning)
+[Using sqlHawk for database versioning](Using-sqlHawk-for-database-versioning)
 
 # Example invocations
 
