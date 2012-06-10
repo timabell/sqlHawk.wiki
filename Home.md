@@ -8,7 +8,7 @@ It is a fork of [SchemaSpy](http://schemaspy.sourceforge.net/) (a sql documentin
 
 # More
 
-* [[Downloads]]
+* [[Downloads]] (and dependencies)
 * [[Usage instructions]]
 * [[Information For Contributors]]
 * [[sqlHawk command line reference]]
