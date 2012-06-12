@@ -121,3 +121,7 @@ Single sign-on (`--sso`) for Sql Server requires `ntlmauth.dll` from `jtds-1.2.5
 
 ## Batch splitting
 There is rudimentary support for splitting upgrade sql scripts into batches by the GO statement. This is prone to parsing errors as sqlHawk doesn't do full SQL parsing before splitting. See http://stackoverflow.com/questions/10734824/how-can-i-support-the-sql-go-statement-in-a-java-jtds-application and https://github.com/timabell/sqlHawk/issues/41 Post 0.6.1 scripts will be split only when GO is found on a line on its own, ignoring whitespace before and after, and case insensitive.
+
+## Upgrade Scripts
+
+SqlHawk uses the filenames & paths of the upgrade scripts to detect what has already been run. If you were to rename a file and run SqlHawk again it will attempt to re-run the script (as it looks new from SqlHawk's point of view). So basically don't do rename scripts after they have been run against your live database! It is however safe to delete scripts once they have been run.
