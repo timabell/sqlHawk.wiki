@@ -2,7 +2,7 @@ Download SqlHawk here, and get the dependencies ready.
  
 # Latest beta
 
-* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.7.3.jar - major refactoring of config loader, ready for integration testing
+* http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.7.3.jar - major refactoring of config loader, ready for integration testing. Html output broken ([issue #70](https://github.com/timabell/sqlHawk/issues/70))
 
 # Older releases
 
