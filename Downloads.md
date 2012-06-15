@@ -3,6 +3,7 @@ Download SqlHawk here, and get the dependencies ready.
 # Latest beta
 
 * http://downloads.timwise.co.uk/sqlhawk/sqlHawk-release-0.7.4.jar - another release following major refactoring of config loader. fixed html output issue. 7x basic integration tests created and passed for mysql and mssql05-jtds
+ * new regression [issue #72](https://github.com/timabell/sqlHawk/issues/72) broken diagrams on windows
 
 # Older releases
 
