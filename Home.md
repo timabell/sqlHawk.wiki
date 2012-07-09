@@ -12,6 +12,6 @@ It is a fork of [SchemaSpy](http://schemaspy.sourceforge.net/) (a sql documentin
 * [[Usage instructions]]
 * [[Information For Contributors]]
 * [[sqlHawk command line reference]]
-* [[sqlHawk scripted versions (feature planning)]]
+* [[scripted upgrades]]
 * [[Using sqlHawk for database versioning]]
 * [[Further reading]]
