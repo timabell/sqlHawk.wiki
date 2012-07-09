@@ -21,10 +21,10 @@ Set up an on-demand build for deploying to live which will
 
 # Using change scripts
 
-(functionality not yet available in sqlHawk)
+See [[scripted upgrades]]
 
 * Create a Scripts folder next to the Procedures folder.
-* Add a text file to the folder named 1.sql
+* Add a text file to the folder named 1_foo.sql
 * Enter the DDL for the change you want made (perhaps using external tools).
 * check in your change
 * Tell your build server to run your "test" deployment.
