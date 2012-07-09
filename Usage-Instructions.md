@@ -8,6 +8,8 @@ See also [sqlHawk command line reference](wiki/sqlHawk-command-line-reference) o
 
 [Using sqlHawk for database versioning](Using-sqlHawk-for-database-versioning)
 
+You should also read the [[scripted upgrades]] page
+
 # Example invocations
 
 ## Get help
