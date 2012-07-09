@@ -8,7 +8,7 @@ It is recommended that scripts are named as follows:
 
 where n is an int without leading zeros. I recommend against leading zeros as as windows explorer etc are capable of recognising a leading digit and sorting correctly these days. Using say "01" etc. would cause nasty jumps if you end up with 100 scripts and have started with 01.
 
-The use of numbers in folder / file names is only be used to set the order that scripts run in. The tool records the script path as the key of the list of scripts that have already been run in the metadata table, and checks for any scripts that have not yet been run, running them in numbered path & filename order.
+The use of numbers in folder / file names is only used to set the order that scripts run in. The tool records the script path as the key of the list of scripts that have already been run in the metadata table, and checks for any scripts that have not yet been run, running them in numbered path & filename order. If there are no numbers at the start of a folder / script name then the scripts will be run in alphabetical order.
 
 # sql batches (GO)
 
