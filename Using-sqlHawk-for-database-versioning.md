@@ -19,6 +19,8 @@ Set up an on-demand build for deploying to live which will
 * back up your live database to file
 * run sqlHawk to apply outstanding changes to your live database
 
+Here's some example scripts for building a Sql Server database with SqlHawk: https://gist.github.com/3164291
+
 # Using change scripts
 
 See [[scripted upgrades]]
