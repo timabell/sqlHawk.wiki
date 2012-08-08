@@ -1,5 +1,7 @@
 Recommended process for using sqlHawk to apply database versioning.
 
+You can find a windows batch file based example here: https://gist.github.com/3164291
+
 # Applying to an existing database
 
 Use the scm output to put your existing procedures, views and functions into source control.
