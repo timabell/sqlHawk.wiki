@@ -10,6 +10,8 @@ See also [sqlHawk command line reference](wiki/sqlHawk-command-line-reference) o
 
 You should also read the [[scripted upgrades]] page
 
+For a real-world example you can take a look at this set of batch scripts that were used to run SqlHawk https://gist.github.com/timabell/3164291
+
 # Example invocations
 
 ## Get help
