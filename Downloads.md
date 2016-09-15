@@ -6,7 +6,7 @@ https://github.com/timabell/sqlHawk/releases
 
 ## Html output - dot
 
-For the relationship graphs you will need the dot executable - http://graphviz.org/Download.php - [direct](http://graphviz.org/pub/graphviz/stable/windows/graphviz-2.38.msi) (which you can install through [NPackd](https://npackd.appspot.com/) if you like).
+For the relationship graphs you will need the dot executable - [graphviz download page](http://graphviz.org/Download.php) / [graphviz 2.38 direct download](http://graphviz.org/pub/graphviz/stable/windows/graphviz-2.38.msi) (also available via [NPackd](https://npackd.appspot.com/) or [chocolatey](https://chocolatey.org/packages/Graphviz)).
 
 ## Sql Server - jtds
 
