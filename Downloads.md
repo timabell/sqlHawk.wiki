@@ -10,7 +10,7 @@ For the relationship graphs you will need the dot executable - [graphviz downloa
 
 ## Sql Server - jtds
 
-To connect to Sql Server you will also need the jtds driver http://jtds.sourceforge.net/ (Direct download link: [jtds-1.2.5-dist.zip](http://downloads.sourceforge.net/project/jtds/jtds/1.2.5/jtds-1.2.5-dist.zip)), Extract this and place the contents in a new folder: "C:\Program Files\jtds-1.2.5\" (or adjust the example paths below). Specify the path of the jar in the command line as follows:
+To connect to Sql Server you will also need the jtds driver http://jtds.sourceforge.net/ ([jtds-1.2.5-dist.zip direct download](http://downloads.sourceforge.net/project/jtds/jtds/1.2.5/jtds-1.2.5-dist.zip?r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Fjtds%2Ffiles%2Fjtds%2F1.2.5%2Fjtds-1.2.5-dist.zip%2Fdownload%3Fuse_mirror%3Dfreefr&ts=1474041134&use_mirror=kent)), Extract this and place the contents in a new folder: "C:\Program Files\jtds-1.2.5\" (or adjust the example paths below). Specify the path of the jar in the command line as follows:
 
     java -jar sqlHawk.jar                                            ^
          --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"  ^
