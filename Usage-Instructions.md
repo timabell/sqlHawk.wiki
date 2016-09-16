@@ -28,7 +28,9 @@ This is what schemaSpy is designed to do. This functionality has been retained (
         --database-input -t mssql05-jtds -h localhost --sso -d test -s dbo   ^
         --driver-path "C:\Program Files\jtds-1.2.5\jtds-1.2.5.jar"           ^
         --html-output --xml-output --target-path ../doc                      ^
-        --graphviz-path "C:\Program Files (x86)\Graphviz\"
+        --graphviz-path "C:\Program Files (x86)\Graphviz\\"
+
+* extra slash at end due to bug in arg parser - https://github.com/timabell/sqlHawk/issues/72
 
 ### Linux
 
